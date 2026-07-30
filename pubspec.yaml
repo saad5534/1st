@@ -1,0 +1,57 @@
+name: portfolio1
+description: "A professional portfolio for Saad Masood - AI Engineer & Computer Vision Specialist"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  
+  # URL Launching
+  url_launcher: ^6.3.0
+  
+  # Animation Libraries
+  animated_background: ^2.0.0
+  particles_flutter: ^3.2.0
+  flutter_animate: ^4.5.0
+  animations: ^2.0.11
+  
+  # Optional for more advanced animations (uncomment if needed)
+  rive: any
+  lottie: any
+  font_awesome_flutter: ^11.0.0
+  google_fonts: ^8.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/background.png
+    - assets/images/ss.jpeg
+    - assets/images/github.png
+    - assets/images/linkedin.png
+    - assets/images/whatsapp.png
+    - assets/images/project1.png
+    - assets/images/project2.png
+    - assets/images/dione.png
+
+  # Optional: Add fonts if needed
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700
+  #       - asset: assets/fonts/Inter-Medium.ttf
+  #         weight: 500
